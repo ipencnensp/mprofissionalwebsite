@@ -20,9 +20,9 @@ website:
   favicon: images/favicon.png
   google-analytics: "G-3790LE2466"
   announcement: 
-    icon: info-circle
+    icon: megaphone
     dismissable: true
-    content: "<strong>Inscrições Abertas!</strong> Edital nº 10/2026 - Credenciamento e Recredenciamento Docente (09/11 a 30/11/2026). <a href='/edital.html' class='alert-link'>Saiba mais</a>"
+    content: "<strong>Inscrições Prorrogadas!</strong> Edital nº 10/2026 - Credenciamento e Recredenciamento Docente (até 04/12/2026, às 17h00). <a href='/edital.html#credenciamento-e-recredenciamento-docente' class='alert-link'>Saiba mais</a>"
     type: primary
     position: below-navbar
   navbar:
