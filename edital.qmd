@@ -13,6 +13,7 @@ Nesta página, você encontra os editais vigentes e o histórico de processos en
 
 ---
 
+<!-- RASCUNHO OCULTO TEMPORARIAMENTE: Processo Seletivo 2027 – Turma 09 (Ingresso)
 ## Processo Seletivo 2027 – Turma 09 (Ingresso)
 
 ::: {.callout-important icon="true"}
@@ -82,6 +83,7 @@ Fique atento às datas principais descritas no edital:
 <br>
 
 ---
+-->
 
 ## Credenciamento e Recredenciamento Docente
 
