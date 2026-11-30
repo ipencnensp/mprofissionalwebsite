@@ -13,19 +13,89 @@ Nesta página, você encontra os editais vigentes e o histórico de processos en
 
 ---
 
-## Credenciamento e Recredenciamento Docente
+## Processo Seletivo 2027 – Turma 09 (Ingresso)
 
 ::: {.callout-important icon="true"}
-### Edital nº 10/2026 – Credenciamento e Recredenciamento Docente <span class="badge bg-success ms-2">Inscrições Abertas</span>
+### Edital do Processo Seletivo — Turma 09 (Ingresso 2027) <span class="badge bg-success ms-2">Inscrições Abertas</span>
+
+O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)** torna público o Edital do Processo Seletivo para ingresso na **Turma 09 (1º Semestre de 2027)** do Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS).
+
+* **Período de Inscrição:** 30/11/2026 a 22/01/2027.
+* **Vagas:** **25 vagas** (sendo 20% reservadas para ações afirmativas — candidatos autodeclarados pretos, pardos, indígenas, quilombolas ou pessoas com deficiência).
+* **Como se inscrever:** Exclusivamente pela plataforma **SIPOS** com envio de toda a documentação exigida em formato PDF.
+
+<div class="d-flex gap-2 flex-wrap my-3">
+  <a href="arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx" target="_blank" class="btn btn-primary shadow-sm">
+    <i class="bi bi-file-earmark-word-fill"></i> Baixar Edital Completo (Word)
+  </a>
+  <a href="http://ipen.sipos.app/mptrcs/inscricao/" target="_blank" class="btn btn-success shadow-sm">
+    <i class="bi bi-pencil-square"></i> Inscreva-se no Sistema SIPOS
+  </a>
+</div>
+
+:::
+
+### Visão Geral
+
+* **Público-Alvo:** Graduados em Medicina, Farmácia e Bioquímica, Biomedicina, Medicina Veterinária, Odontologia, Radiologia, Física Médica, Física, Biologia, Química, Engenharias ou áreas afins.
+* **Duração:** Até 24 meses.
+* **Aulas Presenciais (IPEN-CNEN):** Quartas e quintas-feiras das 14h00 às 19h30 e sextas-feiras das 14h00 às 16h30 (durante o primeiro ano letivo).
+* **Etapas de Seleção:**
+  1. **Etapa 1 (Eliminatória):** Prova objetiva de Conhecimentos Gerais e Específicos (Matemática e Língua Portuguesa — nível Ensino Médio) e Prova de Proficiência em Línguas;
+  2. **Etapa 2 (Eliminatória e Classificatória):** Análise do Currículo Lattes (com autoavaliação) e do Pré-Projeto de Pesquisa;
+  3. **Etapa 3 (Classificatória):** Entrevista com a Comissão do Processo Seletivo.
+
+### Cronograma do Processo Seletivo — Turma 09
+
+Fique atento às datas principais descritas no edital:
+
+| Data | Etapa | Informações / Local |
+| :--- | :--- | :--- |
+| **27/11/2026** | Divulgação do Edital | Site do MP-TRCS (`http://mprofissional.ipen.br`) |
+| **30/11/2026 a 22/01/2027** | **Período de Inscrições** | Via Sistema SIPOS: [ipen.sipos.app/mptrcs/inscricao](http://ipen.sipos.app/mptrcs/inscricao/){target="_blank"} |
+| **26/01/2027** (a partir das 16h) | Divulgação das inscrições deferidas | Site do MP-TRCS |
+| **27/01/2027** | Recurso para inscrições indeferidas | Presencial: Secretaria do MP-TRCS (Prédio do Ensino, 2º andar, 8h–12h30 e 13h30–17h) |
+| **29/01/2027** (9h00 às 15h00) | **Etapa 1:** Prova Objetiva e Proficiência em Línguas | Presencial no IPEN-CNEN |
+| **01/02/2027** (a partir das 16h) | Lista de classificados para as entrevistas | Site do MP-TRCS |
+| **02/02/2027 e 03/02/2027** | **Etapa 3:** Realização das entrevistas | Conforme convocação |
+| **05/02/2027** (a partir das 16h) | **Divulgação da lista de aprovados** | Site do MP-TRCS e telefone (11) 2810-1572 (WhatsApp) |
+| **08/02/2027** | Recurso para candidatos não aprovados | Presencial: Secretaria do MP-TRCS (8h–12h30 e 13h30–17h) |
+| **11/02/2027 a 26/02/2027** | **Período de Matrículas** | Presencial: Secretaria do MP-TRCS (Prédio do Ensino, sala 258, 8h–12h30 e 13h30–17h) |
+| **05/03/2027** | Convocação de lista de espera (vagas remanescentes) | Site do MP-TRCS e telefone (11) 2810-1572 (WhatsApp) |
+| **08/03/2027 a 10/03/2027** | Matrícula em vagas remanescentes | Presencial: Secretaria do MP-TRCS |
+| **10/03/2027** (às 14h00) | **Início das Aulas** *(conforme Cronograma do Edital)* | Contato: [smp@ipen.br](mailto:smp@ipen.br) / (11) 2810-1572 |
+
+### Formulários e Anexos para Inscrição — Turma 09
+
+É obrigatório preencher os anexos **digitalmente** e enviar toda a documentação em formato PDF pela plataforma SIPOS.
+
+| Documento | Descrição | Acesso |
+| :--- | :--- | :---: |
+| **Edital Completo** | Edital do Processo Seletivo — Turma 09 (2027) | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **IGC** | Índice Geral de Cursos - 2024-2025 **Corrigido** (Notas das IES para Anexo 4) | [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/IGC_2024_2025_CORRIGIDO.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
+| **Anexo 1** | Formulário de Inscrição no Processo Seletivo MP-TRCS | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 1 - Formulário de Inscrição.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **Anexo 2** | Termo de Compromisso (e Anuência de Chefia para servidores IPEN) | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 2 - Termo de Compromisso.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **Anexo 3** | Proposta de Pré-Projeto de Pesquisa | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 3 - Proposta de pré-projeto de Pesquisa.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **Anexo 4** | Autoavaliação do Currículo Lattes | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 4 - Autoavaliação do Currículo Lattes.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **Anexo 5 (a e b)** | Promoção de Políticas de Ações Afirmativas (Autodeclaração Étnico-Racial e PcD) | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/ANEXO 5  (a) e (b)- Promoção de Políticas de ações afirmativas.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+
+<br>
+
+---
+
+## Credenciamento e Recredenciamento Docente
+
+::: {.callout-note icon="true"}
+### Edital nº 10/2026 – Credenciamento e Recredenciamento Docente <span class="badge bg-warning text-dark ms-2">Prorrogado até 04/12</span>
 
 Abertura de inscrições para credenciamento de docentes com título de doutor para preenchimento de **07 vagas para novos docentes permanentes** (sendo 2 para Radiofarmácia) e até **14 vagas para recredenciamento** dos atuais docentes permanentes.
 
-* **Período de Inscrição:** 09/11/2026 até às 17h00 do dia 30/11/2026 (impreterivelmente).  
+* **Período de Inscrição:** 09/11/2026 até às 17h00 do dia **04/12/2026** (impreterivelmente — prazo prorrogado via Retificação).  
 * **Como se inscrever:** Enviar a documentação exigida e os anexos devidamente preenchidos para os e-mails [mp.cpg@ipen.br](mailto:mp.cpg@ipen.br) e [smp@ipen.br](mailto:smp@ipen.br).
 
 <div class="d-flex gap-2 flex-wrap my-3">
-  <a href="arquivos/Edital_de_docentes_do_MP-TRCS_2026.pdf" target="_blank" class="btn btn-primary shadow-sm">
-    <i class="bi bi-file-earmark-pdf-fill"></i> Baixar Edital 10/2026 (PDF)
+  <a href="arquivos/Edital_de_docentes_do_MP-TRCS_2026%20-%20RETIFICADO.pdf" target="_blank" class="btn btn-primary shadow-sm">
+    <i class="bi bi-file-earmark-pdf-fill"></i> Baixar Edital 10/2026 Retificado (PDF)
   </a>
   <a href="arquivos/Edital_de_docentes_do_MP-TRCS_2026.docx" target="_blank" class="btn btn-outline-dark shadow-sm">
     <i class="bi bi-file-earmark-word-fill text-primary"></i> Baixar Edital 10/2026 (Word)
@@ -37,26 +107,24 @@ Abertura de inscrições para credenciamento de docentes com título de doutor p
 ### Visão Geral
 
 * **Público-Alvo:** Funcionários ativos ou aposentados do IPEN com título de doutor. É desejável que o candidato atue na área das radiações na saúde e não atue como orientador em outro programa de pós-graduação.
-* **Disponibilidade:** Ministrar disciplinas e orientar no programa a partir da próxima turma (janeiro de 2027).
+* **Disponibilidade:** Ministrar disciplinas e orientar no programa a partir da próxima turma (2027).
 * **Vigência:** O credenciamento será válido até 31 de dezembro de 2029.
 * **Critérios de Avaliação:** Baseados nos quesitos da CAPES para Mestrado Profissional na área de Medicina II (ciclo avaliativo 2025–2028), Portaria CAPES 81/2016 e no Regulamento do Programa MP-TRCS.
 
-### Cronograma
+### Cronograma (Edital 10/2026)
 
 | Data | Etapa |
 | :--- | :--- |
-| **09/11/2026 a 30/11/2026** | **Período de Inscrições e Envio de Documentação (até 17h00)** |
+| **09/11/2026 a 04/12/2026** | **Período de Inscrições e Envio de Documentação (até 17h00 — prorrogado)** |
 | **A partir de 14/12/2026** | **Divulgação do Resultado no site do programa** |
 | **16/12/2026** | **Interposição de Recursos** |
 | **18/12/2026** | **Divulgação do Resultado Final no site do programa** |
 
-### Formulários e Anexos para Inscrição
-
-Faça o download dos formulários abaixo, preencha-os e anexe-os ao seu e-mail de inscrição junto com os demais documentos solicitados no Edital.
+### Formulários e Anexos (Edital 10/2026)
 
 | Documento | Descrição | Acesso |
 | :--- | :--- | :---: |
-| **Edital Completo** | Edital nº 10/2026 - Credenciamento e Recredenciamento Docente | [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-primary target="_blank"} [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **Edital Completo (Retificado)** | Edital nº 10/2026 - Credenciamento e Recredenciamento Docente | [<i class="bi bi-file-earmark-pdf-fill"></i> PDF Retificado](arquivos/Edital_de_docentes_do_MP-TRCS_2026%20-%20RETIFICADO.pdf){.btn .btn-sm .btn-primary target="_blank"} [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
 | **Anexo I** | Ficha de Autoavaliação | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Anexo_I-Ficha_de_autoavaliacao_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Anexo_I-Ficha_de_autoavaliacao_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
 | **Anexo II** | Discriminação dos Itens Contabilizados no Anexo I | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Anexo II_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Anexo II_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
 | **Anexo III** | Recredenciamento Docente – Discriminação dos Itens | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Anexo-III_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Anexo-III_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
@@ -114,90 +182,15 @@ Faça o download dos formulários abaixo, preencha-os e anexe-os ao seu e-mail d
 
 ---
 
-## Processos Seletivos (Ingresso)
+## Histórico: Processo Seletivo 2026 – Turma 08 <span class="badge bg-dark ms-2">Encerrado</span>
 
-::: {.callout-important icon="true"}
-### Lista de Candidatos Aprovados -- Vagas Remanescentes! 
+::: {.callout-note collapse="true" icon="false"}
+### Documentos e Resultados do Processo Seletivo 2026 (Turma 08 — Vagas Remanescentes)
 
-<a href="arquivos/2026-Canditados-Aprovados-Vagas-Remanescentes-Turma08.pdf" class="btn btn-outline-primary btn-lg w-100" target="_blank">
-  <i class="bi bi-file-earmark-pdf"></i> Acesse aqui a Lista de Candidatos Aprovados -- Vagas Remanescentes!
-</a>
-
-<!-- de **26/11/2025 a 23/01/2026**. -->
-:::
-
-### Visão Geral
-
-O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)** torna público o Edital Nº 03/2026 *(ingresso em março de 2026)* para seleção de candidatos ao curso de Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde -- **Vagas Remanescentes**
-
-* **Público-Alvo:** Graduados em Medicina, Farmácia, Biomedicina, Odontologia, Radiologia, Física Médica, Engenharias e áreas afins.
-* **Vagas:** 10 vagas (sendo 20% reservadas para ações afirmativas).
-* **Duração:** Até 24 meses.
-* **Aulas Presenciais:** Quartas e quintas (14h-19h30) e sextas (14h-16h30).
-
-::: {.grid .my-4}
-::: {.g-col-12 .g-col-md-6 .text-center}
-<a href="arquivos/2026-Canditados-Aprovados-Vagas-Remanescentes-Turma08.pdf" class="btn btn-primary btn-lg w-100" target="_blank"> 
- <i class="bi bi-file-earmark-pdf"></i> Lista de Aprovados -- Vagas Remanescentes 
-</a> 
-:::
-::: {.g-col-12 .g-col-md-6 .text-center}
+* [Lista de Candidatos Aprovados — Vagas Remanescentes (PDF)](arquivos/2026-Canditados-Aprovados-Vagas-Remanescentes-Turma08.pdf){target="_blank"}
+* [Edital nº 03/2026 — Vagas Remanescentes Turma 08 (PDF)](arquivos/2026-Edital-MP-TRCS-03-2026-Vagas-Remanescentes-Turma08.pdf){target="_blank"}
+* [Edital Turma 08 Original (PDF)](arquivos/Edital-MP-TRCS-2026 - Turma 08.pdf){target="_blank"}
+* [Lista de Aprovados para Entrevista — Turma 08 (PDF)](arquivos/2026-Divulgacao-da-lista-de-aprovados-para-entrevista-Turma08.pdf){target="_blank"}
+* [Lista de Aprovados — Turma 08 (PDF)](arquivos/2026-Divulgacao-da-lista-de-aprovados-Turma08.pdf){target="_blank"}
 
 :::
-
-::: {.g-col-12 .g-col-md-6 .text-center}
-<a href="arquivos/2026-Edital-MP-TRCS-03-2026-Vagas-Remanescentes-Turma08.pdf" class="btn btn-outline-primary btn-lg w-100" target="_blank">
-  <i class="bi bi-file-earmark-pdf"></i> Baixar Edital de Vagas Remanescentes Completo
-</a>
-:::
-::: {.g-col-12 .g-col-md-6 .text-center}
-<a href="https://w1.solucaoatrio.net.br/ipen-ptrcs/ApplicationNew.do?cycleId=22" class="btn btn-primary btn-lg w-100" target="_blank">
-  <i class="bi bi-pencil-square"></i> Inscreva-se no ATRIO+
-</a>
-:::
-:::
-
----
-
-### Cronograma do Processo Seletivo
-
-Fique atento às datas principais descritas no edital:
-
-| Data | Etapa |
-| :--- | :--- |
-| 26/11/25 a 28/01/26 | ~~**Período de Inscrições (via Sistema ATRIO+)**~~ |
-| 29/01/2026 | ~~Divulgação das inscrições deferidas~~ |
-| ~~29/01/2026~~ | ~~Etapa 1: Prova Objetiva e Proficiência (Presencial)~~  | 
-| ~~30/01/2026~~ | ~~Convocação para Etapa 2 -- Entrevistas~~ |
-| ~~04/02/2026~~ | ~~Entrevistas, a partir de 14h** (cada candidato receberá seu horário da secretaria)~~ |
-| ~~06/02/2026~~ | ~~Convocação para Matrícula -- Candidados aprovados no Processo Seletivo~~ |
-| **02/03/2026**  |  **Divulgação Edital de Vagas Remanescentes ** | 
-| **02/03 a 06/03/2026** | **Inscrição no Processo Seletivo Vagas Remanescentes do MPTRCS no Atrio+** |
-| **06/03/2026** | **Divulgação das inscrições deferidas a partir das 17h**
-| 09/03/2026 | Etapa 1: Prova Objetiva e Proficiência (Presencial)  **13h30 -- 15h30** \
-               Etapa 2: Entrevistas presenciais **15h30 -- 16h30** | 
-| 09/03/2026 | Divulgação Aprovados **a partir das 18h** |
-| 10/03/2026 | Periodo de Recurso |
-| 10/03 a 13/03/2026 | Período de Matrículas |
-| 11/03/2026 | Início das Aulas **às 14h** |
-
-
-
-
-### Formulários do Edital
-
-Acesse abaixo os formulários (**Anexos**) do Edital. Certifique-se de estar logado em sua conta Google/USP para ter acesso às pastas do Drive.
-
-| Documento | Descrição | Acesso |
-| :--- | :--- | :---: |
-| **IGC** | Índice Geral de Cursos - 2024-2025 **Corrigido** (Notas das IES) | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/IGC_2024_2025_CORRIGIDO.pdf){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 1** | Anexo 1 - FORMULÁRIO DE INSCRIÇÃO NO PROCESSO SELETIVO 08/2026 MP-TRCS | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/Anexo 1 - Formulário de Inscrição.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 2** | Anexo 2 - TERMO DE COMPROMISSO | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/Anexo 2 - Termo de compromisso.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 3** | Anexo 3 - Proposta de pré-projeto de Pesquisa | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/Anexo 3 - Proposta de pré-projeto de Pesquisa.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 4** | Anexo 4 - Autoavaliação do Currículo Lattes | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/Anexo 4 - Autoavaliação do Currículo Lattes.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 5** | ANEXO 5 - Promoção de Políticas de ações afirmativas | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/Anexo 5  - Promoção de Políticas de ações afirmativas.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 5a**| ANEXO 5a – Autodeclaração para as vagas das ações afirmativas | [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/Anexo 5a – Auto declaração para as vagas das ações afirmativas.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-| **Anexo 5b**| ANEXO 5b – Pessoa com Deficiência |    [<i class="bi bi-folder-symlink"></i> Acessar](arquivos/ANEXO 5b – Pessoa com Deficiência.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
-
-
-<!-- | **Anexos** | Anexos do Edital do Processo Seletivo Edital Nº 08/2026 *(ingresso em março de 2026)*. | | -->

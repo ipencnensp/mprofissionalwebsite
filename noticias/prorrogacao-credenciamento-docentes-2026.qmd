@@ -1,0 +1,34 @@
+---
+title: "Prorrogação de Prazo: Edital nº 10/2026 de Credenciamento e Recredenciamento Docente"
+subtitle: "Inscrições prorrogadas até 04 de dezembro de 2026, às 17h00, com retificação do Edital e atualização do Anexo III"
+date: "2026-11-30"
+categories: [Editais, Docentes, Acadêmico]
+toc: true
+toc-title: "Nesta página"
+---
+
+A Comissão de Pós-Graduação do **Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS)** informa a **prorrogação do prazo de inscrições** do **Edital nº 10/2026**, referente ao processo de credenciamento de novos docentes permanentes (07 vagas, sendo 2 para Radiofarmácia) e recredenciamento dos atuais docentes permanentes (até 14 vagas).
+
+## Novo Prazo e Retificação
+
+* **Novo período de inscrições:** de **09/11/2026 até as 17h00 do dia 04/12/2026** (impreterivelmente).
+* **Forma de envio:** toda a documentação exigida e os anexos devidamente preenchidos devem ser enviados por e-mail para [mp.cpg@ipen.br](mailto:mp.cpg@ipen.br) e [smp@ipen.br](mailto:smp@ipen.br).
+* **Atualização de documentos:** foi publicada a **versão retificada do Edital nº 10/2026** em PDF e realizados acertos no **Anexo III** (Recredenciamento Docente – Discriminação dos Itens).
+
+## Cronograma Atualizado
+
+| Data | Etapa |
+| :--- | :--- |
+| **09/11/2026 a 04/12/2026** | **Período de Inscrições e Envio de Documentação (até 17h00)** |
+| **A partir de 14/12/2026** | **Divulgação do Resultado no site do programa** |
+| **16/12/2026** | **Interposição de Recursos** |
+| **18/12/2026** | **Divulgação do Resultado Final no site do programa** |
+
+## Documentos Atualizados
+
+::: {.d-flex .gap-2 .flex-wrap .my-3}
+[<i class="bi bi-file-earmark-pdf-fill"></i> Edital nº 10/2026 Retificado (PDF)](../arquivos/Edital_de_docentes_do_MP-TRCS_2026%20-%20RETIFICADO.pdf){.btn .btn-primary target="_blank"}
+[<i class="bi bi-file-earmark-word-fill"></i> Anexo III Atualizado (Word)](../arquivos/Anexo-III_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-outline-primary target="_blank"}
+[<i class="bi bi-file-earmark-pdf-fill"></i> Anexo III Atualizado (PDF)](../arquivos/Anexo-III_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-outline-secondary target="_blank"}
+[<i class="bi bi-folder2-open"></i> Central de Editais (todos os anexos)](../edital.qmd#credenciamento-e-recredenciamento-docente){.btn .btn-outline-info}
+:::
