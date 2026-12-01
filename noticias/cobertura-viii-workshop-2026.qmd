@@ -112,7 +112,7 @@ A Coordenação do MP-TRCS registra um agradecimento especial às secretárias d
 Trechos em vídeo do evento também podem ser acompanhados nas redes sociais oficiais do programa em [@mptrcs.ipen](https://instagram.com/mptrcs.ipen/).
 :::
 
-*Fotos tiradas pela equipe do MP.*
+*Fotos tiradas pela equipe do MP e por Edvaldo Paiva.*
 
 ::: {.d-flex .justify-content-center .gap-3 .mt-5 .flex-wrap}
 [<i class="bi bi-calendar-check"></i> Ver Programação Original](viii-workshop-2026.qmd){.btn .btn-outline-primary}
