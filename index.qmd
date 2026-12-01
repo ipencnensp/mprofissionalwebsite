@@ -78,14 +78,14 @@ Voltado para graduados em Medicina, Farmácia, Biomedicina, Odontologia, Física
 
 ::: {.container-fluid .bg-light .py-5 .my-5 style="border-top: 1px solid #dee2e6; border-bottom: 1px solid #dee2e6;"}
 ::: {.container .text-center}
-<h2 class="display-5 fw-bold text-primary mb-3">Edital de Credenciamento e Recredenciamento Docente</h2>
-<p class="lead mb-4">Prazo de inscrições prorrogado até <strong>04/12/2026 (às 17h00)</strong> para credenciamento de novos docentes permanentes e recredenciamento dos atuais docentes do MP-TRCS.</p>
+<h2 class="display-5 fw-bold text-primary mb-3">Processo Seletivo 2027 — Turma 09 (Edital nº 11/2026)</h2>
+<p class="lead mb-4">Estão abertas as inscrições de <strong>30/11/2026 a 22/01/2027</strong> para o Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (25 vagas). <em>Edital nº 10/2026 (Docentes) também prorrogado até 04/12/2026.</em></p>
 <div class="d-flex justify-content-center gap-3 flex-wrap">
-  <a href="edital.qmd#credenciamento-e-recredenciamento-docente" class="btn btn-primary btn-lg px-4 shadow">
-    <i class="bi bi-file-earmark-text"></i> Acesse o Edital Retificado e Anexos
+  <a href="edital.qmd" class="btn btn-primary btn-lg px-4 shadow">
+    <i class="bi bi-file-earmark-text"></i> Acesse os Editais e Anexos
   </a>
-  <a href="noticias/prorrogacao-credenciamento-docentes-2026.qmd" class="btn btn-outline-primary btn-lg px-4">
-    <i class="bi bi-newspaper"></i> Ler Notícia da Prorrogação
+  <a href="http://ipen.sipos.app/mptrcs/inscricao/" target="_blank" class="btn btn-success btn-lg px-4 shadow">
+    <i class="bi bi-pencil-square"></i> Inscreva-se no SIPOS (Turma 09)
   </a>
 </div>
 :::

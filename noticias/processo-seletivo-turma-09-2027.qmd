@@ -1,8 +1,7 @@
 ---
 title: "Abertas as inscrições para o Processo Seletivo 2027 — Turma 09 do MP-TRCS"
-draft: true
 subtitle: "Programa oferece 25 vagas para profissionais da Saúde e áreas correlatas com ingresso no 1º semestre de 2027"
-date: 2026-11-30
+date: 2026-12-01
 categories: [Processo Seletivo, Editais, Ingresso 2027]
 image: ../images/banner-topo.png
 format:
