@@ -17,17 +17,20 @@ Nesta página, você encontra os editais vigentes e o histórico de processos en
 ## Processo Seletivo 2027 – Turma 09 (Ingresso)
 
 ::: {.callout-important icon="true"}
-### Edital do Processo Seletivo — Turma 09 (Ingresso 2027) <span class="badge bg-success ms-2">Inscrições Abertas</span>
+### Edital nº 11/2026 – Processo Seletivo Turma 09 (Ingresso 2027) <span class="badge bg-success ms-2">Inscrições Abertas</span>
 
-O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)** torna público o Edital do Processo Seletivo para ingresso na **Turma 09 (1º Semestre de 2027)** do Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS).
+O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)** torna público o **Edital nº 11/2026** do Processo Seletivo para ingresso na **Turma 09 (1º Semestre de 2027)** do Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS).
 
 * **Período de Inscrição:** 30/11/2026 a 22/01/2027.
 * **Vagas:** **25 vagas** (sendo 20% reservadas para ações afirmativas — candidatos autodeclarados pretos, pardos, indígenas, quilombolas ou pessoas com deficiência).
 * **Como se inscrever:** Exclusivamente pela plataforma **SIPOS** com envio de toda a documentação exigida em formato PDF.
 
 <div class="d-flex gap-2 flex-wrap my-3">
-  <a href="arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx" target="_blank" class="btn btn-primary shadow-sm">
-    <i class="bi bi-file-earmark-word-fill"></i> Baixar Edital Completo (Word)
+  <a href="arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.pdf" target="_blank" class="btn btn-primary shadow-sm">
+    <i class="bi bi-file-earmark-pdf-fill"></i> Baixar Edital 11/2026 (PDF)
+  </a>
+  <a href="arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx" target="_blank" class="btn btn-outline-dark shadow-sm">
+    <i class="bi bi-file-earmark-word-fill text-primary"></i> Baixar Edital 11/2026 (Word)
   </a>
   <a href="http://ipen.sipos.app/mptrcs/inscricao/" target="_blank" class="btn btn-success shadow-sm">
     <i class="bi bi-pencil-square"></i> Inscreva-se no Sistema SIPOS
@@ -52,19 +55,19 @@ Fique atento às datas principais descritas no edital:
 
 | Data | Etapa | Informações / Local |
 | :--- | :--- | :--- |
-| **27/11/2026** | Divulgação do Edital | Site do MP-TRCS (`http://mprofissional.ipen.br`) |
+| **30/11/2026** | Divulgação do Edital | Site do MP-TRCS (`http://mprofissional.ipen.br`) |
 | **30/11/2026 a 22/01/2027** | **Período de Inscrições** | Via Sistema SIPOS: [ipen.sipos.app/mptrcs/inscricao](http://ipen.sipos.app/mptrcs/inscricao/){target="_blank"} |
 | **26/01/2027** (a partir das 16h) | Divulgação das inscrições deferidas | Site do MP-TRCS |
 | **27/01/2027** | Recurso para inscrições indeferidas | Presencial: Secretaria do MP-TRCS (Prédio do Ensino, 2º andar, 8h–12h30 e 13h30–17h) |
 | **29/01/2027** (9h00 às 15h00) | **Etapa 1:** Prova Objetiva e Proficiência em Línguas | Presencial no IPEN-CNEN |
 | **01/02/2027** (a partir das 16h) | Lista de classificados para as entrevistas | Site do MP-TRCS |
 | **02/02/2027 e 03/02/2027** | **Etapa 3:** Realização das entrevistas | Conforme convocação |
-| **05/02/2027** (a partir das 16h) | **Divulgação da lista de aprovados** | Site do MP-TRCS e telefone (11) 2810-1572 (WhatsApp) |
-| **08/02/2027** | Recurso para candidatos não aprovados | Presencial: Secretaria do MP-TRCS (8h–12h30 e 13h30–17h) |
-| **11/02/2027 a 26/02/2027** | **Período de Matrículas** | Presencial: Secretaria do MP-TRCS (Prédio do Ensino, sala 258, 8h–12h30 e 13h30–17h) |
-| **05/03/2027** | Convocação de lista de espera (vagas remanescentes) | Site do MP-TRCS e telefone (11) 2810-1572 (WhatsApp) |
-| **08/03/2027 a 10/03/2027** | Matrícula em vagas remanescentes | Presencial: Secretaria do MP-TRCS |
-| **10/03/2027** (às 14h00) | **Início das Aulas** *(conforme Cronograma do Edital)* | Contato: [smp@ipen.br](mailto:smp@ipen.br) / (11) 2810-1572 |
+| **04/02/2027** (a partir das 16h) | **Divulgação da lista de aprovados** | Site do MP-TRCS e telefone (11) 2810-1572 (WhatsApp) |
+| **11/02/2027** | Recurso para candidatos não aprovados | Presencial: Secretaria do MP-TRCS (8h–12h30 e 13h30–17h) |
+| **11/02/2027 a 18/02/2027** | **Período de Matrículas** | Presencial: Secretaria do MP-TRCS (Prédio do Ensino, sala 258, 8h–12h30 e 13h30–17h) |
+| **19/02/2027** | Convocação de lista de espera (vagas remanescentes) | Site do MP-TRCS e telefone (11) 2810-1572 (WhatsApp) |
+| **19/02/2027 a 24/02/2027** | Matrícula em vagas remanescentes | Presencial: Secretaria do MP-TRCS |
+| **24/02/2027** (às 14h00) | **Início das Aulas** | Contato: [smp@ipen.br](mailto:smp@ipen.br) / (11) 2810-1572 |
 
 ### Formulários e Anexos para Inscrição — Turma 09
 
@@ -72,7 +75,7 @@ Fique atento às datas principais descritas no edital:
 
 | Documento | Descrição | Acesso |
 | :--- | :--- | :---: |
-| **Edital Completo** | Edital do Processo Seletivo — Turma 09 (2027) | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+| **Edital Completo** | Edital nº 11/2026 — Processo Seletivo Turma 09 (2027) | [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.pdf){.btn .btn-sm .btn-primary target="_blank"} [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
 | **IGC** | Índice Geral de Cursos - 2024-2025 **Corrigido** (Notas das IES para Anexo 4) | [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/IGC_2024_2025_CORRIGIDO.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
 | **Anexo 1** | Formulário de Inscrição no Processo Seletivo MP-TRCS | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 1 - Formulário de Inscrição.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
 | **Anexo 2** | Termo de Compromisso (e Anuência de Chefia para servidores IPEN) | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 2 - Termo de Compromisso.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |

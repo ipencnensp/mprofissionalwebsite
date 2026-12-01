@@ -1,0 +1,84 @@
+---
+title: "Abertas as inscrições para o Processo Seletivo 2027 — Turma 09 do MP-TRCS"
+draft: true
+subtitle: "Programa oferece 25 vagas para profissionais da Saúde e áreas correlatas com ingresso no 1º semestre de 2027"
+date: 2026-11-30
+categories: [Processo Seletivo, Editais, Ingresso 2027]
+image: ../images/banner-topo.png
+format:
+  html:
+    toc: true
+    toc-title: "Nesta página"
+---
+
+::: {.text-center .mb-4}
+![](../images/banner-topo.png){.img-fluid .rounded .shadow style="max-height: 360px; width: 100%; object-fit: cover;" alt="Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde — IPEN-CNEN"}
+:::
+
+O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)**, por meio da Pró-Reitoria de Pós-Graduação *Stricto Sensu* e da Coordenação do **Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS)**, anuncia a abertura do Processo Seletivo para a **Turma 09**, com ingresso previsto para o **1º semestre de 2027**.
+
+As inscrições ocorrem exclusivamente de forma on-line, pela plataforma **SIPOS**, no período de **30 de novembro de 2026 a 22 de janeiro de 2027**.
+
+---
+
+## Vagas e Políticas de Ações Afirmativas
+
+O edital disponibiliza **25 vagas**, com reserva de **20% das vagas** destinadas às ações afirmativas para candidatos autodeclarados negros (pretos e pardos), indígenas, quilombolas ou pessoas com deficiência, em conformidade com a Lei nº 14.723/2023.
+
+::: {.callout-tip title="Nota 4 na CAPES"}
+Reconhecido pela CAPES (Portaria nº 60/2019) e avaliado com **Nota 4** na última Avaliação Quadrienal da área de Medicina II, o MP-TRCS destaca-se pela formação voltada à geração de **produtos técnicos e tecnológicos** aplicáveis diretamente ao sistema de saúde e ao setor produtivo.
+:::
+
+---
+
+## Público-Alvo e Estrutura do Curso
+
+O programa destina-se a graduados em **Medicina, Farmácia e Bioquímica, Biomedicina, Medicina Veterinária, Odontologia, Radiologia, Física Médica, Física, Biologia, Química, Engenharias** e áreas afins, interessados no desenvolvimento, uso e implementação de técnicas e processos inovadores envolvendo radiações ionizantes e não ionizantes na Saúde.
+
+* **Duração:** até 24 meses.
+* **Regime de Aulas (presenciais no IPEN-CNEN, Cidade Universitária, São Paulo):**
+  * **Quartas e quintas-feiras:** 14h00 às 19h30
+  * **Sextas-feiras:** 14h00 às 16h30 *(durante o 1º ano letivo)*
+
+### Áreas de Concentração
+
+1. **Processos de Radiação na Saúde**
+2. **Medicina Nuclear e Radiofarmácia**
+3. **Avaliação de Tecnologias em Saúde (ATS)**
+
+---
+
+## Etapas do Processo Seletivo
+
+A seleção será composta por três etapas:
+
+1. **Etapa 1 (Eliminatória):** Prova objetiva de Conhecimentos Gerais e Específicos (Matemática e Língua Portuguesa — nível Ensino Médio) e Prova de Proficiência em Línguas (29/01/2027);
+2. **Etapa 2 (Eliminatória e Classificatória):** Análise do Currículo Lattes (com autoavaliação) e da Proposta de Pré-Projeto de Pesquisa;
+3. **Etapa 3 (Classificatória):** Entrevista com a Comissão do Processo Seletivo (02 e 03/02/2027).
+
+---
+
+## Datas Principais
+
+| Período / Data | Etapa |
+| :--- | :--- |
+| **30/11/2026 a 22/01/2027** | Inscrições on-line via Sistema SIPOS |
+| **26/01/2027** (a partir das 16h) | Divulgação das inscrições deferidas |
+| **29/01/2027** (9h00 às 15h00) | Etapa 1: Prova Objetiva e Proficiência em Línguas (presencial) |
+| **01/02/2027** (a partir das 16h) | Lista de classificados para as entrevistas |
+| **02/02/2027 e 03/02/2027** | Etapa 3: Entrevistas |
+| **04/02/2027** (a partir das 16h) | Divulgação da lista de candidatos aprovados |
+| **11/02/2027 a 18/02/2027** | Período de matrículas presenciais |
+| **24/02/2027** (às 14h00) | Início das aulas (Turma 09) |
+
+::: {.callout-important title="Documentação Obrigatória"}
+Todos os documentos e anexos (preenchidos **digitalmente** e convertidos em PDF) devem ser enviados no ato da inscrição pelo Sistema SIPOS. Não serão aceitas inscrições com documentação incompleta.
+:::
+
+---
+
+::: {.d-flex .justify-content-center .gap-3 .mt-5 .flex-wrap}
+[<i class="bi bi-file-earmark-text"></i> Acessar Edital e Anexos](../edital.qmd){.btn .btn-primary .btn-lg}
+[<i class="bi bi-pencil-square"></i> Inscreva-se no SIPOS](http://ipen.sipos.app/mptrcs/inscricao/){.btn .btn-success .btn-lg target="_blank"}
+[<i class="bi bi-newspaper"></i> Todas as Notícias](index.qmd){.btn .btn-outline-secondary .btn-lg}
+:::
