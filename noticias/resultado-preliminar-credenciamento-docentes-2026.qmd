@@ -1,0 +1,30 @@
+---
+title: "Resultado Preliminar: Edital nº 10/2026 de Credenciamento e Recredenciamento Docente"
+subtitle: "Divulgada a lista preliminar de credenciados e recredenciados; confira as datas para interposição de recursos (16/12) e resultado final (18/12)"
+date: "2026-12-15"
+categories: [Editais, Docentes, Acadêmico]
+image: ../images/banner_capes_4.jpg
+toc: true
+toc-title: "Nesta página"
+---
+
+A Comissão de Pós-Graduação (CPG) do **Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS)** divulgou hoje, **15 de dezembro de 2026**, o **Resultado Preliminar** do **Edital nº 10/2026**, referente ao processo de credenciamento de novos docentes permanentes e recredenciamento dos atuais docentes permanentes do programa.
+
+## Documento Oficial
+
+::: {.d-flex .gap-2 .flex-wrap .my-3}
+[<i class="bi bi-file-earmark-pdf-fill"></i> Baixar Resultado Preliminar (PDF)](../arquivos/Resultado%20Preliminar%20-%20Edital%20de%20Credenciamento%20e%20Recredenciamento%20Docente%20-%202026.pdf){.btn .btn-primary .btn-lg target="_blank"}
+[<i class="bi bi-folder2-open"></i> Acessar Central de Editais](../edital.qmd#credenciamento-e-recredenciamento-docente){.btn .btn-outline-secondary .btn-lg}
+:::
+
+## Atenção às Próximas Datas Previstas
+
+Os candidatos devem ficar atentos ao cronograma estabelecido no Edital nº 10/2026 (retificado):
+
+| Data | Etapa |
+| :--- | :--- |
+| **15/12/2026** | **Divulgação do Resultado Preliminar** (site do programa) |
+| **16/12/2026** | **Interposição de Recursos** |
+| **18/12/2026** | **Divulgação do Resultado Final** (site do programa) |
+
+Para mais informações ou dúvidas, entre em contato com a Secretaria do MP-TRCS pelo e-mail [smp@ipen.br](mailto:smp@ipen.br) ou telefone **(11) 2810-1572**.

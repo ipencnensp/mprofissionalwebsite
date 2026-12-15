@@ -88,8 +88,25 @@ Fique atento às datas principais descritas no edital:
 
 ## Credenciamento e Recredenciamento Docente
 
+::: {.callout-important icon="true"}
+### Resultado Preliminar — Edital nº 10/2026 <span class="badge bg-info text-dark ms-2">Resultado Preliminar Divulgado</span>
+
+A Comissão de Pós-Graduação (CPG) do MP-TRCS torna público o **Resultado Preliminar** do **Edital nº 10/2026** (Credenciamento e Recredenciamento Docente).
+
+* **Data de divulgação:** 15/12/2026.
+* **Interposição de recursos:** **16/12/2026**.
+* **Divulgação do Resultado Final:** **18/12/2026**, no site do programa.
+
+<div class="d-flex gap-2 flex-wrap my-3">
+  <a href="arquivos/Resultado%20Preliminar%20-%20Edital%20de%20Credenciamento%20e%20Recredenciamento%20Docente%20-%202026.pdf" target="_blank" class="btn btn-primary shadow-sm">
+    <i class="bi bi-file-earmark-pdf-fill"></i> Baixar Resultado Preliminar (PDF)
+  </a>
+</div>
+
+:::
+
 ::: {.callout-note icon="true"}
-### Edital nº 10/2026 – Credenciamento e Recredenciamento Docente <span class="badge bg-warning text-dark ms-2">Prorrogado até 04/12</span>
+### Edital nº 10/2026 – Credenciamento e Recredenciamento Docente <span class="badge bg-secondary ms-2">Inscrições Encerradas</span>
 
 Abertura de inscrições para credenciamento de docentes com título de doutor para preenchimento de **07 vagas para novos docentes permanentes** (sendo 2 para Radiofarmácia) e até **14 vagas para recredenciamento** dos atuais docentes permanentes.
 
