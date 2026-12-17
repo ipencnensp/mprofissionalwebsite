@@ -1,6 +1,7 @@
 ---
 title: "Editais"
 subtitle: "Central de documentos oficiais, processos seletivos e bolsas de estudo do MPTRCS"
+description: "Editais vigentes, cronogramas, anexos e resultados dos processos seletivos e de bolsas do MP-TRCS IPEN."
 format:
   html:
     toc: true
@@ -31,7 +32,7 @@ O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)** torna público
   <a href="arquivos/Edital-MP-TRCS-2027-Turma09/Edital-MP-TRCS-2027 - Turma 09.docx" target="_blank" class="btn btn-outline-dark shadow-sm">
     <i class="bi bi-file-earmark-word-fill text-primary"></i> Baixar Edital 11/2026 (Word)
   </a>
-  <a href="http://ipen.sipos.app/mptrcs/inscricao/" target="_blank" class="btn btn-success shadow-sm">
+  <a href="https://ipen.sipos.app/mptrcs/inscricao/" target="_blank" rel="noopener noreferrer" class="btn btn-success shadow-sm">
     <i class="bi bi-pencil-square"></i> Inscreva-se no Sistema SIPOS
   </a>
 </div>
@@ -52,10 +53,12 @@ O **Instituto de Pesquisas Energéticas e Nucleares (IPEN-CNEN)** torna público
 
 Fique atento às datas principais descritas no edital:
 
+::: {.table-responsive}
+
 | Data | Etapa | Informações / Local |
 | :--- | :--- | :--- |
-| **30/11/2026** | Divulgação do Edital | Site do MP-TRCS (`http://mprofissional.ipen.br`) |
-| **30/11/2026 a 22/01/2027** | **Período de Inscrições** | Via Sistema SIPOS: [ipen.sipos.app/mptrcs/inscricao](http://ipen.sipos.app/mptrcs/inscricao/){target="_blank"} |
+| **30/11/2026** | Divulgação do Edital | Site do MP-TRCS (`https://mprofissional.ipen.br`) |
+| **30/11/2026 a 22/01/2027** | **Período de Inscrições** | Via Sistema SIPOS: [ipen.sipos.app/mptrcs/inscricao](https://ipen.sipos.app/mptrcs/inscricao/){target="_blank" rel="noopener noreferrer"} |
 | **26/01/2027** (a partir das 16h) | Divulgação das inscrições deferidas | Site do MP-TRCS |
 | **27/01/2027** | Recurso para inscrições indeferidas | Presencial: Secretaria do MP-TRCS (Prédio do Ensino, 2º andar, 8h–12h30 e 13h30–17h) |
 | **29/01/2027** (9h00 às 15h00) | **Etapa 1:** Prova Objetiva e Proficiência em Línguas | Presencial no IPEN-CNEN |
@@ -68,9 +71,13 @@ Fique atento às datas principais descritas no edital:
 | **19/02/2027 a 24/02/2027** | Matrícula em vagas remanescentes | Presencial: Secretaria do MP-TRCS |
 | **24/02/2027** (às 14h00) | **Início das Aulas** | Contato: [smp@ipen.br](mailto:smp@ipen.br) / (11) 2810-1572 |
 
+:::
+
 ### Formulários e Anexos para Inscrição — Turma 09
 
 É obrigatório preencher os anexos **digitalmente** e enviar toda a documentação em formato PDF pela plataforma SIPOS.
+
+::: {.table-responsive}
 
 | Documento | Descrição | Acesso |
 | :--- | :--- | :---: |
@@ -81,6 +88,8 @@ Fique atento às datas principais descritas no edital:
 | **Anexo 3** | Proposta de Pré-Projeto de Pesquisa | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 3 - Proposta de pré-projeto de Pesquisa.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
 | **Anexo 4** | Autoavaliação do Currículo Lattes | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/Anexo 4 - Autoavaliação do Currículo Lattes.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
 | **Anexo 5 (a e b)** | Promoção de Políticas de Ações Afirmativas (Autodeclaração Étnico-Racial e PcD) | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Edital-MP-TRCS-2027-Turma09/ANEXO%205%20%20(a)%20e%20(b)-%20Promoção%20de%20Políticas%20de%20ações%20afirmativas.docx){.btn .btn-sm .btn-outline-primary target="_blank"} |
+
+:::
 
 <br>
 
@@ -133,6 +142,8 @@ Abertura de inscrições para credenciamento de docentes com título de doutor p
 
 ### Cronograma (Edital 10/2026)
 
+::: {.table-responsive}
+
 | Data | Etapa |
 | :--- | :--- |
 | **09/11/2026 a 04/12/2026** | **Período de Inscrições e Envio de Documentação (até 17h00 — prorrogado)** |
@@ -140,7 +151,11 @@ Abertura de inscrições para credenciamento de docentes com título de doutor p
 | **16/12/2026** | **Interposição de Recursos** |
 | **18/12/2026** | **Divulgação do Resultado Final no site do programa** |
 
+:::
+
 ### Formulários e Anexos (Edital 10/2026)
+
+::: {.table-responsive}
 
 | Documento | Descrição | Acesso |
 | :--- | :--- | :---: |
@@ -148,6 +163,8 @@ Abertura de inscrições para credenciamento de docentes com título de doutor p
 | **Anexo I** | Ficha de Autoavaliação | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Anexo_I-Ficha_de_autoavaliacao_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Anexo_I-Ficha_de_autoavaliacao_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
 | **Anexo II** | Discriminação dos Itens Contabilizados no Anexo I | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Anexo II_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Anexo II_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
 | **Anexo III** | Recredenciamento Docente – Discriminação dos Itens | [<i class="bi bi-file-earmark-word-fill"></i> Word](arquivos/Anexo-III_Edital_de_docentes_do_MP-TRCS_2026.docx){.btn .btn-sm .btn-outline-primary target="_blank"} [<i class="bi bi-file-earmark-pdf-fill"></i> PDF](arquivos/Anexo-III_Edital_de_docentes_do_MP-TRCS_2026.pdf){.btn .btn-sm .btn-outline-secondary target="_blank"} |
+
+:::
 
 <br>
 
@@ -165,7 +182,7 @@ Abertura de inscrições para credenciamento de docentes com título de doutor p
 
 :::
 
-#### Edital nº 05/2026 - Bolsas para o Mestrado Profissional <span class="badge bg-dark ms-2">Inscrições Encerradas</span>
+### Edital nº 05/2026 - Bolsas para o Mestrado Profissional <span class="badge bg-dark ms-2">Inscrições Encerradas</span>
 
 O Programa de Pós-graduação Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde (MP-TRCS) torna público o edital para seleção de 3 (três) bolsas de estudo. A distribuição das vagas prevê 01 (uma) bolsa para candidatos autodeclarados pretos, pardos e indígenas, e 02 (duas) bolsas para ampla concorrência. O valor da bolsa mensal é de R$ 2.100,00.
 

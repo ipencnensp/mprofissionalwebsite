@@ -1,16 +1,16 @@
 ---
 title: "Parcerias Corporativas"
 subtitle: "Conecte sua empresa à excelência científica do IPEN"
+description: "Parcerias corporativas, pesquisa aplicada e capacitação de colaboradores no Mestrado Profissional MP-TRCS IPEN."
 format:
   html:
-    toc: true
-    toc-title: "Nesta página"
+    toc: false
 ---
 
-::: {.column-screen .bg-primary .text-white .py-5 .mb-5}
+::: {.column-screen .py-5 .mb-5 style="background-color: #0d47a1; color: #ffffff;"}
 ::: {.container}
-# Inovação Sob Medida para o Setor de Saúde
-### Transforme desafios operacionais em soluções tecnológicas capacitando seus colaboradores no Mestrado Profissional do IPEN.
+<h1 class="display-5 fw-bold mb-3" style="color: #ffffff;">Inovação Sob Medida para o Setor de Saúde</h1>
+<p class="lead mb-0" style="color: #e3f2fd;">Transforme desafios operacionais em soluções tecnológicas capacitando seus colaboradores no Mestrado Profissional do IPEN.</p>
 :::
 :::
 
@@ -23,20 +23,20 @@ O **Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde**
 ::: {.grid .text-center .my-5}
 
 ::: {.g-col-12 .g-col-md-4}
-### <i class="bi bi-graph-up-arrow text-primary" style="font-size: 3rem;"></i>
-#### Resolução de Problemas Reais
+<div aria-hidden="true"><i class="bi bi-graph-up-arrow text-primary" style="font-size: 3rem;"></i></div>
+### Resolução de Problemas Reais
 O tema da dissertação do seu colaborador será um **desafio real da sua empresa**. Nossos docentes orientam o desenvolvimento de uma solução técnica, protocolo ou produto aplicável.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-### <i class="bi bi-people-fill text-primary" style="font-size: 3rem;"></i>
-#### Retenção de Talentos
+<div aria-hidden="true"><i class="bi bi-people-fill text-primary" style="font-size: 3rem;"></i></div>
+### Retenção de Talentos
 Oferecer qualificação de alto nível é uma das formas mais eficazes de reter talentos. Seu profissional evolui sem sair do mercado de trabalho.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-### <i class="bi bi-shield-check text-primary" style="font-size: 3rem;"></i>
-#### Excelência e Compliance
+<div aria-hidden="true"><i class="bi bi-shield-check text-primary" style="font-size: 3rem;"></i></div>
+### Excelência e Compliance
 Garanta que sua equipe domine as normas mais recentes e as tecnologias de ponta, elevando a segurança e a qualidade dos serviços prestados aos pacientes.
 :::
 

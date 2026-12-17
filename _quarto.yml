@@ -2,7 +2,9 @@ project:
   type: website
   output-dir: docs
   resources:
-    - "arquivos"
+    - "programa/docentes/*/fotos/"
+    - "images/*"
+    - "arquivos/*"
     - "CNAME"
     - ".nojekyll"
   render: 
@@ -17,6 +19,9 @@ project:
 
 website:
   title: "MPTRCS"
+  site-url: "https://mprofissional.ipen.br"
+  description: "Programa de Pós-Graduação Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde do IPEN-CNEN (São Paulo)."
+  open-graph: true
   favicon: images/favicon.png
   google-analytics: "G-3790LE2466"
   announcement: 
@@ -91,9 +96,9 @@ website:
          <img src="/images/logo-capes.png" height="50" alt="Logo CAPES">
         </div>
         <p style="margin-top: 10px;">
-         © 2025 Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde.<br>
+         © 2026 Mestrado Profissional em Tecnologia das Radiações em Ciências da Saúde.<br>
          Av. Prof. Lineu Prestes, 2242 - Cidade Universitária, São Paulo - SP<br>
-         Email: smp@ipen.br | Telefones: +5511 281-1570 ou 1572 <br>
+         Email: smp@ipen.br | Telefones: +55 11 2810-1570 ou 2810-1572 <br>
         </p>
        ```
 
@@ -105,13 +110,7 @@ format:
     css: styles.css
     toc: true
     link-external-newwindow: true
-
-resources:
-  - "programa/docentes/*/fotos/"
-  - "images/*"
-  - "arquivos/*"
-  - CNAME
-  - .nojekyll
+    link-external-rel: "noopener noreferrer"
 
 lang: pt-BR
 

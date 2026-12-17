@@ -10,6 +10,7 @@ about:
   id: person-profile
   template: jolla
   image: fotos/denise-maria-zezell.jpeg
+  image-alt: "Retrato da Profa. Dra. Denise Maria Zezell, Coordenadora do MP-TRCS"
   links:
     - icon: link
       text: Lattes
