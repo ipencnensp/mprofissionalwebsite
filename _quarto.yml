@@ -105,8 +105,13 @@ website:
 format:
   html:
     theme:
-      - spacelab
-      - brand
+      light:
+        - spacelab
+        - brand
+      dark:
+        - darkly
+        - brand
+    respect-user-color-scheme: true
     css: styles.css
     toc: true
     link-external-newwindow: true
